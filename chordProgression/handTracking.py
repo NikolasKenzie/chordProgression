@@ -7,6 +7,7 @@ import pygame
 
 pygame.mixer.init()
 
+#cihuy
 
 mp_hands = mp.solutions.hands
 mp_draw = mp.solutions.drawing_utils
@@ -130,7 +131,7 @@ def handle_hand(all_landmarks, label):
         return "none"
 
     return None
-# url = "http://192.168.1.2:4747/mjpegfeed"
+
 cap = cv2.VideoCapture(0, cv2.CAP_DSHOW)
 cap.set(cv2.CAP_PROP_FRAME_WIDTH, 640)
 cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 480)
